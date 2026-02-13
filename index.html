@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cabañas Los Aguilar y Molinas</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(to right, #00695c, #004d40);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.85;
+        }
+
+        .boton {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 30px;
+            background-color: #ff9800;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 30px;
+            transition: background 0.3s;
+        }
+
+        .boton:hover {
+            background-color: #e68900;
+        }
+
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .servicios {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            width: 280px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        footer {
+            background-color: #004d40;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            .servicios {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Cabañas Los Aguilar y Molinas</h1>
+    <p>Disfruta la naturaleza en Villarrica, Región de la Araucanía</p>
+    <a class="boton" href="https://wa.me/56912345678" target="_blank">
+        Reservar por WhatsApp
+    </a>
+</header>
+
+<section>
+    <h2>Nuestras Cabañas</h2>
+    <div class="servicios">
+        <div class="card">
+            <h3>Cabaña Familiar</h3>
+            <p>Perfecta para familias grandes. Comodidad y tranquilidad garantizadas.</p>
+        </div>
+        <div class="card">
+            <h3>Cabaña Romántica</h3>
+            <p>Ideal para parejas que buscan privacidad y un entorno natural.</p>
+        </div>
+        <div class="card">
+            <h3>Cabaña Premium</h3>
+            <p>Con todas las comodidades y vistas panorámicas al lago.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Sobre Nosotros</h2>
+    <p>Creadas y gestionadas por Cecilia Ampuero, Jonathan Molina el manco, María Aguilar y Cristobal Muñoz el mas bacan, nuestras cabañas combinan comodidad, naturaleza y atención personalizada para cada visitante.</p>
+</section>
+
+<section>
+    <h2>Galería</h2>
+    <p>Aquí puedes agregar imágenes de las cabañas, el lago y el entorno natural.</p>
+</section>
+
+<section>
+    <h2>Contacto</h2>
+    <a class="boton" href="https://wa.me/56912345678" target="_blank">
+        Reservar o Consultar por WhatsApp
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Cabañas Los Aguilar y Molinas. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
